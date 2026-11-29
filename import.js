@@ -589,6 +589,7 @@ const main = (config) => {
     // ==============================================================
     
     "DOMAIN-SUFFIX,gemini.google.com,Google", 
+    "DOMAIN-SUFFIX,googleapis.com,Google", 
     //admin.net 测试
     "DOMAIN-SUFFIX,adminnet.top,国内直连", 
     "DOMAIN-SUFFIX,saily.com,美国",
