@@ -591,7 +591,7 @@ const main = (config) => {
     "DOMAIN-SUFFIX,gemini.google.com,Google", 
     //admin.net 测试
     "DOMAIN-SUFFIX,adminnet.top,国内直连", 
-
+    "DOMAIN-SUFFIX,saily.com,美国",
 
     
     // 明确直连的常见国内/本地/特定域名
