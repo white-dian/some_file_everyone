@@ -593,7 +593,7 @@ const main = (config) => {
     //admin.net 测试
     "DOMAIN-SUFFIX,adminnet.top,国内直连", 
     "DOMAIN-SUFFIX,saily.com,美国",
-
+    "DOMAIN-SUFFIX,ibestservices.com,国内直连", 
     
     // 明确直连的常见国内/本地/特定域名
     "DOMAIN-SUFFIX,lan,国内直连",
